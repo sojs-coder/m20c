@@ -1,18 +1,10 @@
-import React, { useState, useEffect, useRef } from "react";
+import { useState, useEffect, useRef } from "react";
 import {
   ChevronRight,
   ChevronDown,
-  BookOpen,
   CheckCircle,
   Circle,
   ArrowLeft,
-  GraduationCap,
-  Lightbulb,
-  FileText,
-  Play,
-  Star,
-  Menu,
-  X,
 } from "lucide-react";
 import katex from "katex";
 import "katex/dist/katex.min.css";
@@ -1235,7 +1227,6 @@ export default function Math20CLearning() {
     return {};
   });
   const [expandedConcepts, setExpandedConcepts] = useState({});
-  const [sidebarOpen, setSidebarOpen] = useState(false);
 
   const toggleComplete = (sectionId) => {
     setCompletedSections((prev) => ({

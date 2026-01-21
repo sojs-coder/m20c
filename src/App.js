@@ -1,4 +1,3 @@
-import logo from './logo.svg';
 import './App.css';
 import Math20CLearning from './Math-20C-Learning';
 function App() {
